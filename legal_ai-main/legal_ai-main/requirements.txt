@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pdfplumber
+chromadb
+openai
+langchain
+sentence-transformers
+tqdm
+dateparser
+pydantic
+numpy==1.26.4
+fpdf2
